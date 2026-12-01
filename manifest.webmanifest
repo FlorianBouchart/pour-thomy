@@ -1,0 +1,16 @@
+{
+ "name": "Douze nuits",
+ "short_name": "Douze nuits",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#111A28",
+ "theme_color": "#172437",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
