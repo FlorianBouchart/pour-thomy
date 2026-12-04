@@ -89,9 +89,9 @@ window.GIFTS = [
       "Alors voici le rappel que je veux te partager : je suis pleinement conscient de mon engagement envers toi, et envers Dieu. Et je suis dans la joie quand je sais que c'est toi que j'ai choisie pour la vie."
     ] },
 
-  { day: 10, type: "voucher", title: "Joker mariage", teaser: "Un bon à gratter.", value: "Joker", valueLabel: "une tâche en moins",
-    body: ["Une tâche du mariage, n'importe laquelle, que je prends à ma charge, sans soupirer et sans poser de question. Rappeler le traiteur, coller les noms sur le miroir, poser l'eucalyptus sur les onze tables, répondre à la tante qui redemande l'adresse : tu choisis."],
-    terms: "Valable une fois. Câlin offert en prime." },
+  { day: 10, type: "voucher", title: "Joker : ce que tu veux", teaser: "Un bon à gratter.", value: "Joker", valueLabel: "ce que tu veux",
+    body: ["Ce joker, c'est toi qui décides de ce qu'il vaut. Un cadeau, un soin, une envie, n'importe quoi : tu me demandes ce que tu souhaites, et c'est oui. Prends tout le temps qu'il te faut pour y réfléchir. Le jour où tu sais, tu me montres ce bon."],
+    terms: "Valable une fois, sans date limite. Aucune question, aucun soupir." },
 
   { day: 11, type: "voucher", title: "Cinq minutes rien qu'à nous", teaser: "Pour ce soir, pendant la dot.", value: "5 min", valueLabel: "rien qu'à nous",
     body: [
