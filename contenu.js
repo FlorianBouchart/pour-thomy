@@ -70,7 +70,7 @@ window.GIFTS = [
     body: [
       "Thomy,",
       "Ce soir, on ne fait rien d'autre : un film tous les deux, sous le plaid, avec du chocolat chaud et les bougies allumées.",
-      "C'est toi qui choisis le film. Même un film de Noël qu'on a déjà vu quatre fois. Surtout si c'est ça.",
+      "C'est toi qui choisis le film, même un film de Noël.",
       "Téléphones rangés, et interdiction de parler du plan de table."
     ] },
 
