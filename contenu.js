@@ -66,9 +66,13 @@ window.GIFTS = [
     intro: "Ce soir, ferme les yeux. Les portes s'ouvrent, tout le monde se lève, et on entre tous les deux. Voici notre chanson d'entrée, composée pour toi : piano, cordes, chœur, trompette, saxophone et cloches d'hiver. Monte le son, fort.",
     original: { t: "Biblical", a: "Callum Scott" } },
 
-  { day: 6, type: "voucher", title: "Ce soir, film à deux", teaser: "Un bon à gratter.", value: "Ce soir", valueLabel: "plaid inclus",
-    body: ["Ce soir, on ne fait rien d'autre : un film tous les deux, sous le plaid, avec du chocolat chaud et les bougies allumées. C'est toi qui choisis le film. Même un film de Noël qu'on a déjà vu quatre fois. Surtout si c'est ça."],
-    terms: "Valable ce soir. Téléphones rangés, interdiction de parler du plan de table." },
+  { day: 6, type: "letter", title: "Ce soir, film à deux", teaser: "Un petit programme pour ce soir.",
+    body: [
+      "Thomy,",
+      "Ce soir, on ne fait rien d'autre : un film tous les deux, sous le plaid, avec du chocolat chaud et les bougies allumées.",
+      "C'est toi qui choisis le film. Même un film de Noël qu'on a déjà vu quatre fois. Surtout si c'est ça.",
+      "Téléphones rangés, et interdiction de parler du plan de table."
+    ] },
 
   { day: 7, type: "voucher", title: "Un soin du visage chez Yume", teaser: "Un bon à gratter.", value: "Yume", valueLabel: "soin du visage",
     body: ["Un soin du visage rien que pour toi, chez Yume, pour arriver au 12 avec une peau de rêve. Le rendez-vous est déjà pris : mercredi 9 décembre à 15 h 30. Tu n'as plus qu'à te laisser chouchouter."],
@@ -93,12 +97,13 @@ window.GIFTS = [
     body: ["Ce joker, c'est toi qui décides de ce qu'il vaut. Un cadeau, un soin, une envie, n'importe quoi : tu me demandes ce que tu souhaites, et c'est oui. Prends tout le temps qu'il te faut pour y réfléchir. Le jour où tu sais, tu me montres ce bon."],
     terms: "Valable une fois, sans date limite. Aucune question, aucun soupir." },
 
-  { day: 11, type: "voucher", title: "Cinq minutes rien qu'à nous", teaser: "Pour ce soir, pendant la dot.", value: "5 min", valueLabel: "rien qu'à nous",
+  { day: 11, type: "letter", title: "Un moment rien qu'à nous", teaser: "Pour ce soir, pendant la dot.",
     body: [
-      "Aujourd'hui, nos deux familles se retrouvent au domaine, et on ne va pas s'arrêter de la journée.",
-      "Alors voici un bon pour ce soir : pendant la dot, à n'importe quel moment, tu me fais un signe et on s'éclipse cinq minutes, rien que nous deux, sous les guirlandes de la terrasse. Juste pour respirer, se regarder, et se dire qu'on y est."
-    ],
-    terms: "Valable ce soir seulement, pendant la dot." },
+      "Thomy,",
+      "Aujourd'hui, nos deux familles se retrouvent au domaine, et on ne va vraiment pas avoir le temps de s'arrêter. Alors ce soir, pas de cadeau à ouvrir.",
+      "Juste une promesse : à un moment de la soirée, on prend du temps ensemble. On s'éclipse tous les deux, loin du bruit, pour parler de tout et de rien, et pour se recentrer sur notre alliance, sur ce qu'on s'apprête à vivre demain devant Dieu.",
+      "Fais-moi un signe quand tu veux. Je serai là."
+    ] },
 
   { day: 12, type: "finale", hour: 6, title: "Aujourd'hui, je t'épouse", teaser: "Mon petit mot du matin.", sign: "Ton futur mari",
     body: [
